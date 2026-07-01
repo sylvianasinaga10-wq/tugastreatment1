@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajukan Layanan — Loket Layanan Mahasiswa</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark">LLM</span>
+        <span class="brand__name">Loket Layanan Mahasiswa</span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html" class="is-active">Ajukan Layanan</a>
+        <a href="tabel.html">Data Layanan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-intro">
+      <span class="page-intro__eyebrow">Formulir</span>
+      <h1>Ajukan permintaan layanan</h1>
+      <p>Isi data di bawah untuk mengajukan layanan akademik. Nomor tiket dibuat otomatis begitu formulir dikirim.</p>
+    </div>
+
+    <section class="ticket">
+      <div class="ticket__body">
+        <div class="ticket__head">
+          <div>
+            <p class="ticket__queue-label">Nomor tiket berikutnya</p>
+            <p class="ticket__queue-number" id="nextQueueNumber">L-001</p>
+          </div>
+          <span class="ticket__stamp">Belum diproses</span>
+        </div>
+
+        <form id="serviceForm" novalidate>
+          <div class="form-grid">
+            <div class="field field--full" data-field="nama">
+              <label for="nama">Nama lengkap</label>
+              <input type="text" id="nama" name="nama" placeholder="Contoh: Siti Amara" autocomplete="name">
+              <span class="field__error"></span>
+            </div>
+
+            <div class="field" data-field="nim">
+              <label for="nim">NIM</label>
+              <input type="text" id="nim" name="nim" placeholder="Contoh: 21110001" inputmode="numeric">
+              <span class="field__error"></span>
+            </div>
+
+            <div class="field" data-field="layanan">
+              <label for="layanan">Jenis layanan</label>
+              <select id="layanan" name="layanan">
+                <option value="" disabled selected>Pilih jenis layanan</option>
+                <option value="Surat Aktif Kuliah">Surat Aktif Kuliah</option>
+                <option value="Legalisir Ijazah">Legalisir Ijazah</option>
+                <option value="Cuti Akademik">Cuti Akademik</option>
+                <option value="Perbaikan Nilai (KRS)">Perbaikan Nilai (KRS)</option>
+                <option value="Bebas Pustaka">Bebas Pustaka</option>
+                <option value="Lainnya">Lainnya</option>
+              </select>
+              <span class="field__error"></span>
+            </div>
+
+            <div class="field field--full" data-field="keterangan">
+              <label for="keterangan">Keterangan <span class="hint">(opsional)</span></label>
+              <textarea id="keterangan" name="keterangan" placeholder="Tambahkan detail permintaan jika diperlukan"></textarea>
+              <span class="field__error"></span>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--primary">Ajukan layanan</button>
+            <button type="reset" class="btn btn--ghost" id="resetBtn">Bersihkan formulir</button>
+            <span class="form-note">Data tersimpan otomatis di perangkat ini.</span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Loket Layanan Mahasiswa &mdash; proyek pembelajaran integrasi HTML, CSS, JavaScript &amp; Git.
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast__dot"></span>
+    <span id="toastText">Tiket berhasil dibuat.</span>
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

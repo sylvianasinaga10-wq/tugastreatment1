@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Layanan — Loket Layanan Mahasiswa</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark">LLM</span>
+        <span class="brand__name">Loket Layanan Mahasiswa</span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">Ajukan Layanan</a>
+        <a href="tabel.html" class="is-active">Data Layanan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-intro">
+      <span class="page-intro__eyebrow">Rekap</span>
+      <h1>Data pengajuan layanan</h1>
+      <p>Seluruh tiket yang telah diajukan melalui formulir tersimpan dan ditampilkan di tabel berikut.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="toolbar__search">
+        <input type="text" id="searchInput" placeholder="Cari nama, NIM, atau jenis layanan...">
+      </div>
+      <span class="count-pill" id="countPill">0 tiket</span>
+    </div>
+
+    <div class="table-wrap" id="tableWrap">
+      <table id="dataTable">
+        <thead>
+          <tr>
+            <th>Tiket</th>
+            <th>Nama</th>
+            <th>NIM</th>
+            <th>Jenis Layanan</th>
+            <th>Keterangan</th>
+            <th>Tanggal</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody">
+          <!-- diisi oleh JavaScript -->
+        </tbody>
+      </table>
+    </div>
+
+    <div class="empty-state" id="emptyState" hidden>
+      <span class="empty-state__icon">Loket kosong</span>
+      <h2>Belum ada tiket</h2>
+      <p>Silakan ajukan layanan lebih dahulu melalui halaman formulir.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    Loket Layanan Mahasiswa &mdash; proyek pembelajaran integrasi HTML, CSS, JavaScript &amp; Git.
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast__dot"></span>
+    <span id="toastText">Tiket dihapus.</span>
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
